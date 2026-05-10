@@ -1,0 +1,18 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "David",
+        "Email": ""
+      }
+    ],
+    "Category": "System Information",
+    "Description": "Monitor and control Docker Compose projects (up/down, status, logs).",
+    "Icon": "docker",
+    "Id": "local.plasma6.dockercompose",
+    "Name": "Docker Compose Monitor",
+    "Version": "0.1"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "KPackageStructure": "Plasma/Applet"
+}
